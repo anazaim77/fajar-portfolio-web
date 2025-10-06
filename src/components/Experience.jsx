@@ -8,79 +8,110 @@ const Experience = () => {
 
   const experiences = [
     {
-      title: "Senior Frontend Engineer",
-      company: "Tech Innovations Inc.",
-      location: "San Francisco, CA",
-      period: "2022 - Present",
+      title: "Full-time Freelance Software Engineer",
+      company: "Hijra",
+      location: "Remote / Jakarta",
+      period: "Sep 2024 - Feb 2025",
       description:
-        "Leading frontend development for enterprise-level applications. Architecting scalable React solutions and mentoring junior developers.",
+        "Built automated end-to-end testing for core-banking migration and developed new financing products. Left due to company-wide layoff.",
       achievements: [
-        "Improved application performance by 40% through code optimization",
-        "Led migration from JavaScript to TypeScript across 50+ components",
-        "Implemented design system used across 5 product teams",
-        "Reduced bundle size by 35% using code splitting and lazy loading",
+        "Built automated end-to-end testing for core-banking migration, preventing production disruptions",
+        "Designed mobile testing workflows for acquisition team — improving stability under tight release cycles",
+        "Developed new financing products and optimized web app performance through testing feedback loops",
+        "Authored front-end API and technical documentation to simplify onboarding and cross-team collaboration",
       ],
       technologies: [
+        "React Native",
         "React",
         "TypeScript",
-        "Next.js",
-        "GraphQL",
-        "Tailwind CSS",
+        "Playwright",
+        "Cypress",
+        "CI/CD",
       ],
       color: "from-cyan-500 to-blue-600",
     },
     {
-      title: "Frontend Developer",
-      company: "Digital Solutions Ltd.",
-      location: "New York, NY",
-      period: "2020 - 2022",
+      title: "Freelance Software Engineer",
+      company: "Flip",
+      location: "Remote / Jakarta",
+      period: "Apr 2024 - Nov 2024",
       description:
-        "Developed responsive web applications and mobile apps using React and React Native. Collaborated with design and backend teams.",
+        "Built new lending product from scratch and integrated KMM modules into payment system for cross-platform reliability.",
       achievements: [
-        "Built 10+ production-ready React applications",
-        "Developed cross-platform mobile app with 50K+ downloads",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Achieved 95+ Lighthouse scores on all projects",
+        "Built a new lending product from scratch, from ideation to launch — increasing user engagement",
+        "Integrated KMM modules into Flip's payment system for cross-platform reliability",
+        "Managed pre-launch testing and readiness measurement systems to ensure stable releases",
+        "Collaborated with cross-functional teams to deliver features on tight deadlines",
       ],
-      technologies: [
-        "React",
-        "React Native",
-        "Redux",
-        "REST APIs",
-        "Styled Components",
-      ],
+      technologies: ["React Native", "TypeScript", "KMM", "Testing", "CI/CD"],
       color: "from-purple-500 to-pink-600",
     },
     {
-      title: "Junior Frontend Developer",
-      company: "StartUp Ventures",
-      location: "Austin, TX",
-      period: "2019 - 2020",
+      title: "Software Engineer 2",
+      company: "Flip",
+      location: "Remote / Hybrid (Jakarta)",
+      period: "Jun 2022 - Apr 2024",
       description:
-        "Contributed to frontend development of SaaS products. Focused on creating reusable components and improving user experience.",
+        "Maintained legacy codebases and led multiple fintech integrations including P2P lending, e-commerce lending, and mutual funds.",
       achievements: [
-        "Developed 30+ reusable React components",
-        "Improved page load time by 50% through optimization",
-        "Collaborated with UX team to implement accessibility features",
-        "Participated in code reviews and agile ceremonies",
+        "Maintained legacy codebases and prevented failures through continuous testing and hotfix automation",
+        "Created deployment-status dashboard and force-update mechanism, boosting version adoption rates",
+        "Enhanced Flip's UI Kit (Native Base) for consistent UX across multiple platforms",
+        "Led fintech integrations: P2P Lending, E-commerce Lending (WebView & Native), and Mutual Funds",
       ],
-      technologies: ["React", "JavaScript", "CSS3", "Git", "Webpack"],
+      technologies: [
+        "React Native",
+        "TypeScript",
+        "Redux",
+        "WebView",
+        "Native Base",
+        "REST APIs",
+      ],
       color: "from-green-500 to-teal-600",
     },
     {
-      title: "Frontend Intern",
-      company: "Web Agency Pro",
-      location: "Remote",
-      period: "2018 - 2019",
+      title: "Software Engineer",
+      company: "Flip",
+      location: "Remote / Jakarta",
+      period: "Oct 2021 - Jun 2022",
       description:
-        "Assisted in building client websites and learning modern frontend technologies. Gained hands-on experience with React ecosystem.",
+        "Led mobile app release lifecycle and managed App Store/Play Store submissions with optimized deployment pipelines.",
       achievements: [
-        "Built 5+ client websites from scratch",
-        "Learned React, Redux, and modern JavaScript",
-        "Contributed to open-source projects",
-        "Received full-time offer upon completion",
+        "Led the mobile app release lifecycle, streamlining deployment pipelines",
+        "Acted as release branch gatekeeper, enforcing code quality and stability",
+        "Managed App Store / Play Store submissions, optimizing metadata for visibility and compliance",
+        "Improved release cadence and reduced deployment errors through automation",
       ],
-      technologies: ["HTML", "CSS", "JavaScript", "React", "Bootstrap"],
+      technologies: [
+        "React Native",
+        "JavaScript",
+        "CI/CD",
+        "Git",
+        "App Store",
+        "Play Store",
+      ],
+      color: "from-blue-500 to-indigo-600",
+    },
+    {
+      title: "Frontend Developer",
+      company: "Qiblat Indonesia",
+      location: "Onsite / Bogor",
+      period: "May 2019 - Oct 2021",
+      description:
+        "Architected cross-platform mutual-fund platform and built GitLab CI/CD pipeline to automate builds, tests, and deployments.",
+      achievements: [
+        "Architected a cross-platform mutual-fund platform, delivering it ahead of schedule",
+        "Deployed production builds to both App Store and Play Store with full compliance",
+        "Built a GitLab CI/CD pipeline to automate builds, tests, and deployments — drastically improving release cadence",
+        "Initiated an e-learning mobile app project with optimized tech-stack selection for faster turnaround",
+      ],
+      technologies: [
+        "React Native",
+        "JavaScript",
+        "GitLab CI/CD",
+        "Redux",
+        "REST APIs",
+      ],
       color: "from-orange-500 to-red-600",
     },
   ];
@@ -261,7 +292,7 @@ const Experience = () => {
         {/* Download Resume CTA */}
         <motion.div variants={itemVariants} className="text-center mt-16">
           <motion.a
-            href="/resume.pdf"
+            href="https://drive.google.com/file/d/1hvLdLE66uFJ2u2t2TvJXOJy5XxIgMhE0/view?usp=sharing"
             download
             className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-lg font-semibold text-white hover:shadow-lg hover:shadow-cyan-500/50 transition-all duration-300"
             whileHover={{ scale: 1.05, y: -2 }}

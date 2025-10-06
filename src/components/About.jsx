@@ -30,27 +30,27 @@ const About = () => {
   const highlights = [
     {
       icon: Code2,
-      title: "React Expertise",
+      title: "Full-Stack JavaScript",
       description:
-        "Building scalable web applications with React, Next.js, and modern state management",
+        "Expert in the complete JavaScript ecosystem - React/React Native for frontend/mobile and Node.js/NestJS for backend development",
     },
     {
       icon: Smartphone,
-      title: "React Native",
+      title: "React & React Native",
       description:
-        "Creating cross-platform mobile apps with native performance and smooth UX",
-    },
-    {
-      icon: Palette,
-      title: "UI/UX Focus",
-      description:
-        "Crafting beautiful, intuitive interfaces with attention to detail and accessibility",
+        "Building high-performance mobile and web applications with React Native and React, delivering seamless user experiences across platforms",
     },
     {
       icon: Zap,
-      title: "Performance",
+      title: "Backend Development",
       description:
-        "Optimizing applications for speed, efficiency, and exceptional user experience",
+        "Developing robust backend services with Node.js and NestJS, including RESTful APIs, database design, and microservices architecture",
+    },
+    {
+      icon: Palette,
+      title: "Testing & DevOps",
+      description:
+        "Implementing comprehensive testing strategies (Playwright, Cypress, WDIO) and CI/CD automation with Docker and modern DevOps practices",
     },
   ];
 
@@ -59,12 +59,14 @@ const About = () => {
     "React Native",
     "TypeScript",
     "Next.js",
-    "Tailwind CSS",
     "Redux",
-    "GraphQL",
-    "REST APIs",
-    "Git",
-    "Responsive Design",
+    "XState",
+    "React Query",
+    "Tailwind CSS",
+    "Playwright",
+    "Cypress",
+    "Node.js",
+    "NestJS",
   ];
 
   return (
@@ -87,24 +89,29 @@ const About = () => {
           <motion.div variants={itemVariants} className="space-y-6">
             <div className="glass-effect p-8 rounded-2xl">
               <h3 className="text-2xl font-bold mb-4 gradient-text">
-                Passionate Frontend Developer
+                Full-Stack JavaScript Expert
               </h3>
               <p className="text-gray-300 leading-relaxed mb-4">
-                I'm a Frontend Engineer with a deep passion for creating
-                exceptional user experiences. With expertise in React and React
-                Native, I specialize in building responsive, performant, and
-                visually stunning applications that users love.
+                I'm a Full-Stack JavaScript Engineer with over 4 years of
+                experience, specializing in React, React Native, and TypeScript
+                for frontend/mobile, with strong backend expertise in Node.js
+                and NestJS. I love building high-performance, reliable
+                applications that balance clean architecture with exceptional
+                user experience.
               </p>
               <p className="text-gray-300 leading-relaxed mb-4">
-                My journey in frontend development has been driven by a constant
-                desire to learn and master the latest technologies. I believe in
-                writing clean, maintainable code and following best practices to
-                deliver high-quality solutions.
+                I've led projects from concept to launch across the entire
+                stack, improved system stability through comprehensive testing
+                and CI/CD automation, and worked effectively across distributed
+                teams. My experience spans fintech applications, e-commerce
+                platforms, and banking systems, always focusing on delivering
+                quality end-to-end solutions.
               </p>
               <p className="text-gray-300 leading-relaxed">
-                When I'm not coding, you'll find me exploring new design trends,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
+                With deep expertise in the JavaScript ecosystem, I build
+                complete full-stack applications using React/React Native on the
+                frontend and Node.js/NestJS on the backend, complemented by
+                robust testing strategies and modern DevOps practices.
               </p>
             </div>
 
@@ -170,10 +177,10 @@ const About = () => {
           className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16"
         >
           {[
-            { number: "5+", label: "Years Experience" },
-            { number: "50+", label: "Projects Completed" },
-            { number: "30+", label: "Happy Clients" },
-            { number: "100%", label: "Satisfaction Rate" },
+            { number: "4+", label: "Years Experience" },
+            { number: "5+", label: "Companies Worked" },
+            { number: "20+", label: "Projects Delivered" },
+            { number: "100%", label: "Commitment" },
           ].map((stat, index) => (
             <motion.div
               key={index}

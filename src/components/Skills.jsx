@@ -7,47 +7,49 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: "Frontend",
+      title: "Languages",
+      skills: [
+        { name: "JavaScript", level: 95, icon: "🟨" },
+        { name: "TypeScript", level: 90, icon: "🔷" },
+        { name: "PHP", level: 75, icon: "🐘" },
+        { name: "Dart", level: 70, icon: "🎯" },
+      ],
+    },
+    {
+      title: "Frontend & Mobile",
       skills: [
         { name: "React", level: 95, icon: "⚛️" },
-        { name: "React Native", level: 90, icon: "📱" },
-        { name: "TypeScript", level: 88, icon: "🔷" },
+        { name: "React Native", level: 95, icon: "📱" },
         { name: "Next.js", level: 85, icon: "▲" },
-        { name: "JavaScript", level: 95, icon: "🟨" },
-        { name: "HTML/CSS", level: 98, icon: "🎨" },
+        { name: "Redux", level: 90, icon: "🔄" },
+        { name: "XState", level: 80, icon: "🎰" },
+        { name: "React Query", level: 85, icon: "🔍" },
+        { name: "Tailwind CSS", level: 90, icon: "💨" },
+        { name: "Flutter", level: 70, icon: "🦋" },
       ],
     },
     {
-      title: "Styling & UI",
+      title: "Testing & Tools",
       skills: [
-        { name: "Tailwind CSS", level: 92, icon: "💨" },
-        { name: "Styled Components", level: 85, icon: "💅" },
-        { name: "Material-UI", level: 80, icon: "🎭" },
-        { name: "Framer Motion", level: 88, icon: "🎬" },
-        { name: "Responsive Design", level: 95, icon: "📐" },
-        { name: "CSS-in-JS", level: 85, icon: "🎪" },
-      ],
-    },
-    {
-      title: "State & Data",
-      skills: [
-        { name: "Redux", level: 85, icon: "🔄" },
-        { name: "Context API", level: 90, icon: "🌐" },
-        { name: "React Query", level: 82, icon: "🔍" },
-        { name: "GraphQL", level: 78, icon: "📊" },
-        { name: "REST APIs", level: 92, icon: "🔌" },
-        { name: "Zustand", level: 80, icon: "🐻" },
-      ],
-    },
-    {
-      title: "Tools & Others",
-      skills: [
-        { name: "Git", level: 90, icon: "🔀" },
-        { name: "Webpack", level: 75, icon: "📦" },
-        { name: "Vite", level: 88, icon: "⚡" },
-        { name: "Jest", level: 80, icon: "🃏" },
+        { name: "Playwright", level: 85, icon: "🎭" },
+        { name: "Cypress", level: 85, icon: "🌲" },
+        { name: "WDIO", level: 80, icon: "🤖" },
+        { name: "Postman", level: 90, icon: "📮" },
         { name: "Figma", level: 85, icon: "🎨" },
-        { name: "Performance", level: 88, icon: "🚀" },
+        { name: "Git", level: 95, icon: "🔀" },
+      ],
+    },
+    {
+      title: "Backend & DevOps",
+      skills: [
+        { name: "Node.js", level: 80, icon: "🟢" },
+        { name: "NestJS", level: 75, icon: "🐱" },
+        { name: "Express.js", level: 80, icon: "🚂" },
+        { name: "MySQL", level: 75, icon: "🐬" },
+        { name: "PostgreSQL", level: 70, icon: "🐘" },
+        { name: "Docker", level: 75, icon: "🐳" },
+        { name: "CI/CD", level: 85, icon: "🔄" },
+        { name: "Firebase", level: 85, icon: "🔥" },
       ],
     },
   ];
@@ -169,15 +171,15 @@ const Skills = () => {
           <div className="flex flex-wrap justify-center gap-6">
             {[
               { name: "React", color: "from-cyan-400 to-blue-500" },
+              { name: "React Native", color: "from-blue-500 to-purple-600" },
               { name: "TypeScript", color: "from-blue-500 to-blue-600" },
               { name: "Next.js", color: "from-gray-700 to-gray-900" },
-              { name: "Tailwind", color: "from-cyan-400 to-teal-500" },
               { name: "Redux", color: "from-purple-500 to-purple-700" },
-              { name: "GraphQL", color: "from-pink-500 to-purple-600" },
               { name: "Node.js", color: "from-green-500 to-green-700" },
-              { name: "Git", color: "from-orange-500 to-red-600" },
-              { name: "Figma", color: "from-purple-400 to-pink-500" },
-              { name: "Vite", color: "from-purple-500 to-yellow-500" },
+              { name: "Playwright", color: "from-red-500 to-pink-600" },
+              { name: "Cypress", color: "from-green-400 to-teal-500" },
+              { name: "Docker", color: "from-blue-400 to-cyan-500" },
+              { name: "Firebase", color: "from-orange-500 to-yellow-500" },
             ].map((tech, index) => (
               <motion.div
                 key={index}
@@ -201,8 +203,8 @@ const Skills = () => {
         {/* Certifications or Learning */}
         <motion.div variants={itemVariants} className="mt-12 text-center">
           <p className="text-gray-400 text-lg">
-            Continuously learning and staying updated with the latest frontend
-            technologies
+            Continuously learning and expanding skills from frontend to
+            full-stack development
           </p>
           <div className="flex justify-center gap-4 mt-6">
             <motion.div
@@ -210,7 +212,7 @@ const Skills = () => {
               whileHover={{ scale: 1.05 }}
             >
               <span className="text-cyan-400 font-semibold">
-                📚 Always Learning
+                📚 Full-Stack Journey
               </span>
             </motion.div>
             <motion.div
@@ -218,7 +220,7 @@ const Skills = () => {
               whileHover={{ scale: 1.05 }}
             >
               <span className="text-purple-400 font-semibold">
-                🎯 Best Practices
+                🎯 Quality First
               </span>
             </motion.div>
           </div>

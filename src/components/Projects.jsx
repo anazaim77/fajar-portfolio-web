@@ -9,70 +9,182 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "E-Commerce Platform",
+      title: "GKP - Keuangan Platform",
       description:
-        "A full-featured e-commerce platform built with React and Redux. Features include product catalog, shopping cart, checkout process, and user authentication.",
+        "Built a full-stack financial management system that tracks income, expenses, multi-fund programs, and real-time reporting dashboards. Combined a React + Redux Toolkit frontend with a Node.js, Prisma, and PostgreSQL backend, containerized via Docker and fronted by Nginx for scalable deployments.",
       image:
-        "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop",
-      tags: ["React", "Redux", "Tailwind CSS", "Stripe"],
-      demoLink: "https://demo.example.com",
-      githubLink: "https://github.com",
+        "https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=800&h=600&fit=crop",
+      tags: [
+        "React",
+        "TypeScript",
+        "TailwindCSS",
+        "Tanstack Query",
+        "React Hook Form",
+        "Tanstack router",
+        "Axios",
+        "Node.js",
+        "Prisma",
+        "PostgreSQL",
+        "Docker",
+        "Nginx",
+      ],
+      color: "from-slate-900 to-cyan-700",
+    },
+    {
+      title: "Hijra Bank - Core Banking Testing",
+      description:
+        "Built automated end-to-end testing infrastructure for core-banking migration, preventing production disruptions. Introduced Next.js dashboards, WebdriverIO suites, and Gherkin specs that streamlined collaboration under tight release cycles.",
+      image:
+        "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=600&fit=crop",
+      tags: ["Next.js", "WebdriverIO", "Gherkin", "Playwright", "CI/CD"],
+      demoLink: "https://hijra.id",
       color: "from-blue-500 to-cyan-500",
     },
     {
-      title: "Social Media Dashboard",
+      title: "Flip - Bank Transfer App",
       description:
-        "Real-time analytics dashboard for social media management. Built with Next.js and Chart.js, featuring data visualization and performance metrics.",
+        "Joined the core team to uplift developer experience, providing a shared UI kit and tooling that improved delivery speed. Tuned the app for better performance and stability while coordinating force-update and hotfix releases.",
+      image:
+        "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=600&fit=crop",
+      tags: [
+        "React Native",
+        "Developer Experience",
+        "Performance",
+        "UI Kit",
+        "Release Management",
+      ],
+      color: "from-amber-500 to-rose-500",
+    },
+    {
+      title: "Yoinves - Mutual Fund Platform",
+      description:
+        "Architected a cross-platform mutual-fund platform, delivering it ahead of schedule. Built GitLab CI/CD pipeline to automate builds, tests, and deployments.",
       image:
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
-      tags: ["Next.js", "TypeScript", "Chart.js", "API Integration"],
-      demoLink: "https://demo.example.com",
-      githubLink: "https://github.com",
+      tags: [
+        "React Native",
+        "React",
+        "Redux",
+        "GitLab CI/CD",
+        "CodeIgniter",
+        "Laravel",
+      ],
+      demoLink: "https://yoinves.id",
+      color: "from-indigo-500 to-purple-500",
+    },
+    {
+      title: "Flip - Lending Product",
+      description:
+        "Built a new lending product from scratch, from ideation to launch. Integrated KMM modules into payment system for cross-platform reliability and managed pre-launch testing systems.",
+      image:
+        "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&h=600&fit=crop",
+      tags: ["React Native", "TypeScript", "KMM", "Redux", "Testing"],
       color: "from-purple-500 to-pink-500",
     },
     {
-      title: "Fitness Tracking App",
+      title: "Flip - P2P Lending Integration",
       description:
-        "Cross-platform mobile app for fitness tracking and workout planning. Built with React Native, featuring workout logs, progress tracking, and social features.",
+        "Integrated partner P2P lending services using WebView with secure credential handling. Built seamless user experience for loan applications within the Flip ecosystem.",
       image:
-        "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=800&h=600&fit=crop",
-      tags: ["React Native", "Expo", "Firebase", "Redux"],
-      demoLink: "https://demo.example.com",
-      githubLink: "https://github.com",
+        "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=800&h=600&fit=crop",
+      tags: ["React Native", "WebView", "TypeScript"],
       color: "from-green-500 to-teal-500",
     },
     {
-      title: "Task Management System",
+      title: "Flip - E-commerce Lending",
       description:
-        "Collaborative task management tool with real-time updates. Features include drag-and-drop boards, team collaboration, and deadline tracking.",
+        "Built lending flows with Typeform integration for smooth conversions. Rebuilt registration forms natively, improving user experience and speed significantly.",
       image:
-        "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop",
-      tags: ["React", "GraphQL", "Apollo", "Framer Motion"],
-      demoLink: "https://demo.example.com",
-      githubLink: "https://github.com",
+        "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
+      tags: ["React Native", "TypeScript", "Typeform"],
       color: "from-orange-500 to-red-500",
     },
     {
-      title: "Weather Forecast App",
+      title: "Flip - Mutual Funds Integration",
       description:
-        "Beautiful weather application with detailed forecasts and interactive maps. Built with React and integrated with multiple weather APIs.",
+        "Connected mutual-fund partner via JavaScript Interface (WebView) for secure data exchange. Enabled seamless investment experience within the Flip app.",
       image:
-        "https://images.unsplash.com/photo-1592210454359-9043f067919b?w=800&h=600&fit=crop",
-      tags: ["React", "API Integration", "Geolocation", "PWA"],
-      demoLink: "https://demo.example.com",
-      githubLink: "https://github.com",
+        "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=600&fit=crop",
+      tags: ["React Native", "WebView", "JavaScript Interface", "Security"],
       color: "from-cyan-500 to-blue-500",
     },
     {
-      title: "Portfolio CMS",
+      title: "So High - Mobile App",
       description:
-        "Content management system for portfolio websites. Features include drag-and-drop builder, theme customization, and SEO optimization.",
+        "SoHigh is a restaurant and karaoke companion app that lets guests reserve tables, order food and drinks, request karaoke performances, and send gifts to entertainers—all from their seats. Built with React Native and Firebase for Android and iOS users across Singapore.",
       image:
-        "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&h=600&fit=crop",
-      tags: ["Next.js", "Headless CMS", "Tailwind", "MDX"],
-      demoLink: "https://demo.example.com",
-      githubLink: "https://github.com",
-      color: "from-indigo-500 to-purple-500",
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop",
+      tags: [
+        "React",
+        "React Native",
+        "TypeScript",
+        "Redux Toolkit",
+        "Firebase",
+        "React Hook Form",
+      ],
+      color: "from-pink-500 to-purple-500",
+    },
+    {
+      title: "Flip UI Kit - Libraries & Web App",
+      description:
+        "Served as maintainer for Flip's centralized UI component library, ensuring consistent design across mobile products. Enhanced Native Base components, documented usage, and delivered Storybook previews while publishing the toolkit to NPM for internal teams.",
+      image:
+        "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800&h=600&fit=crop",
+      tags: [
+        "React",
+        "React Native",
+        "Native Base",
+        "TypeScript",
+        "Expo",
+        "Storybook",
+        "NPM",
+      ],
+      color: "from-teal-500 to-emerald-500",
+    },
+    {
+      title: "eTWPAD - Mobile App",
+      description:
+        "Built eTWPAD for Indonesian National Armed Forces members to manage mandatory housing savings, review payment history, and submit mortgage applications on mobile. Leveraged React Native with Redux Toolkit and Axios for real-time, secure integrations to backend services.",
+      image:
+        "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=600&fit=crop",
+      tags: ["React", "React Native", "Redux Toolkit", "Axios", "TypeScript"],
+      color: "from-slate-500 to-blue-500",
+    },
+    {
+      title: "GDE Procurement - Web App",
+      description:
+        "Delivered a procurement management platform for Geo Dipa Energi to streamline request submissions, delivery tracking, and audit-ready reporting across nationwide branches. Built with React, Redux, and Metronic for a scalable, responsive internal experience.",
+      image:
+        "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=800&h=600&fit=crop",
+      tags: ["React", "Redux", "Metronic", "Axios"],
+      color: "from-lime-500 to-emerald-500",
+    },
+    {
+      title: "GDE - User Management Platform",
+      description:
+        "Created an internal RBAC and VPN access management system for Geo Dipa Energi, enabling admins to centrally manage user roles, permissions, and authentication across nationwide branches. Implemented with React, Redux, and Metronic to deliver a secure, efficient control panel for IT teams.",
+      image:
+        "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop",
+      tags: ["React", "Redux", "Axios", "Metronic"],
+      color: "from-sky-500 to-indigo-500",
+    },
+    {
+      title: "Soleh - Mobile App",
+      description:
+        "Prototyped Soleh, a Sharia-compliant mutual fund marketplace that helps users buy, sell, and monitor Islamic investment portfolios with real-time insights. Built in React Native with Axios to showcase streamlined financial workflows for the Indonesian market.",
+      image:
+        "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&h=600&fit=crop",
+      tags: ["React", "React Native", "Axios"],
+      color: "from-rose-500 to-orange-500",
+    },
+    {
+      title: "I-Think - Mobile App",
+      description:
+        "Developed I-Think, an e-learning platform focused on investment education with live webinars, video courses, podcasts, and ebooks. Integrated Agora SDK for real-time sessions and built a smooth React Native experience backed by Axios data flows.",
+      image:
+        "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=600&fit=crop",
+      tags: ["React", "React Native", "Axios", "Agora SDK"],
+      color: "from-purple-500 to-blue-600",
     },
   ];
 
@@ -171,30 +283,37 @@ const Projects = () => {
                 </div>
 
                 {/* Links */}
-                <div className="flex gap-4">
-                  <motion.a
-                    href={projects[currentIndex].demoLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-lg font-semibold text-white hover:shadow-lg hover:shadow-cyan-500/50 transition-all duration-300"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <ExternalLink className="w-5 h-5" />
-                    Live Demo
-                  </motion.a>
-                  <motion.a
-                    href={projects[currentIndex].githubLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-6 py-3 glass-effect rounded-lg font-semibold text-white border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <Github className="w-5 h-5" />
-                    Code
-                  </motion.a>
-                </div>
+                {(projects[currentIndex].demoLink ||
+                  projects[currentIndex].githubLink) && (
+                  <div className="flex gap-4">
+                    {projects[currentIndex].demoLink && (
+                      <motion.a
+                        href={projects[currentIndex].demoLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-lg font-semibold text-white hover:shadow-lg hover:shadow-cyan-500/50 transition-all duration-300"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                      >
+                        <ExternalLink className="w-5 h-5" />
+                        Live Demo
+                      </motion.a>
+                    )}
+                    {projects[currentIndex].githubLink && (
+                      <motion.a
+                        href={projects[currentIndex].githubLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 px-6 py-3 glass-effect rounded-lg font-semibold text-white border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                      >
+                        <Github className="w-5 h-5" />
+                        Code
+                      </motion.a>
+                    )}
+                  </div>
+                )}
               </motion.div>
             </div>
 
@@ -253,28 +372,34 @@ const Projects = () => {
                 ></div>
 
                 {/* Overlay Links */}
-                <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <motion.a
-                    href={project.demoLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-3 bg-white/20 backdrop-blur-sm rounded-full hover:bg-white/30 transition-all"
-                    whileHover={{ scale: 1.2, rotate: 5 }}
-                    whileTap={{ scale: 0.9 }}
-                  >
-                    <ExternalLink className="w-5 h-5 text-white" />
-                  </motion.a>
-                  <motion.a
-                    href={project.githubLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-3 bg-white/20 backdrop-blur-sm rounded-full hover:bg-white/30 transition-all"
-                    whileHover={{ scale: 1.2, rotate: -5 }}
-                    whileTap={{ scale: 0.9 }}
-                  >
-                    <Github className="w-5 h-5 text-white" />
-                  </motion.a>
-                </div>
+                {(project.demoLink || project.githubLink) && (
+                  <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    {project.demoLink && (
+                      <motion.a
+                        href={project.demoLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-3 bg-white/20 backdrop-blur-sm rounded-full hover:bg-white/30 transition-all"
+                        whileHover={{ scale: 1.2, rotate: 5 }}
+                        whileTap={{ scale: 0.9 }}
+                      >
+                        <ExternalLink className="w-5 h-5 text-white" />
+                      </motion.a>
+                    )}
+                    {project.githubLink && (
+                      <motion.a
+                        href={project.githubLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-3 bg-white/20 backdrop-blur-sm rounded-full hover:bg-white/30 transition-all"
+                        whileHover={{ scale: 1.2, rotate: -5 }}
+                        whileTap={{ scale: 0.9 }}
+                      >
+                        <Github className="w-5 h-5 text-white" />
+                      </motion.a>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Project Info */}
@@ -305,7 +430,7 @@ const Projects = () => {
         {/* View More */}
         <motion.div variants={itemVariants} className="text-center mt-12">
           <motion.a
-            href="https://github.com"
+            href="https://github.com/anazaim77"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-4 glass-effect rounded-lg font-semibold text-white border border-cyan-500/50 hover:border-cyan-500 hover:bg-white/5 transition-all duration-300"

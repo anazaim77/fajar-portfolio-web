@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Heart, ArrowUp, Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { Heart, ArrowUp, Github, Linkedin, Mail } from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -19,10 +19,13 @@ const Footer = () => {
       { name: "Contact", href: "#contact" },
     ],
     social: [
-      { icon: Github, href: "https://github.com", label: "GitHub" },
-      { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-      { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
-      { icon: Mail, href: "mailto:john.doe@example.com", label: "Email" },
+      { icon: Github, href: "https://github.com/anazaim77", label: "GitHub" },
+      {
+        icon: Linkedin,
+        href: "https://www.linkedin.com/in/fajartripamungkas/",
+        label: "LinkedIn",
+      },
+      { icon: Mail, href: "mailto:fajartrigo@gmail.com", label: "Email" },
     ],
   };
 
@@ -37,11 +40,12 @@ const Footer = () => {
               className="text-2xl font-bold gradient-text"
               whileHover={{ scale: 1.05 }}
             >
-              {"<Dev />"}
+              {"<Code />"}
             </motion.h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Frontend Engineer passionate about creating beautiful, performant,
-              and user-friendly web and mobile applications.
+              Full-Stack JavaScript Expert specializing in React, React Native,
+              Node.js, and NestJS. Building high-performance, reliable
+              applications with clean architecture.
             </p>
             <div className="flex gap-4">
               {footerLinks.social.map((social, index) => (
@@ -97,26 +101,21 @@ const Footer = () => {
                 <span className="text-cyan-400 font-medium">Email:</span>
                 <br />
                 <a
-                  href="mailto:john.doe@example.com"
+                  href="mailto:fajartrigo@gmail.com"
                   className="hover:text-cyan-400 transition-colors"
                 >
-                  john.doe@example.com
-                </a>
-              </li>
-              <li className="text-gray-400">
-                <span className="text-cyan-400 font-medium">Phone:</span>
-                <br />
-                <a
-                  href="tel:+15551234567"
-                  className="hover:text-cyan-400 transition-colors"
-                >
-                  +1 (555) 123-4567
+                  fajartrigo@gmail.com
                 </a>
               </li>
               <li className="text-gray-400">
                 <span className="text-cyan-400 font-medium">Location:</span>
                 <br />
-                San Francisco, CA
+                Jakarta, Indonesia
+              </li>
+              <li className="text-gray-400">
+                <span className="text-cyan-400 font-medium">Status:</span>
+                <br />
+                Open to opportunities
               </li>
             </ul>
           </div>
@@ -133,7 +132,7 @@ const Footer = () => {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
           >
-            © {currentYear} John Doe. All rights reserved.
+            © {currentYear} Fajar Tri Pamungkas. All rights reserved.
           </motion.p>
 
           <motion.p
@@ -145,21 +144,6 @@ const Footer = () => {
             Made with <Heart className="w-4 h-4 text-red-500 animate-pulse" />{" "}
             and React
           </motion.p>
-
-          <motion.div
-            className="flex items-center gap-4 text-sm text-gray-400"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-          >
-            <a href="#" className="hover:text-cyan-400 transition-colors">
-              Privacy Policy
-            </a>
-            <span>•</span>
-            <a href="#" className="hover:text-cyan-400 transition-colors">
-              Terms of Service
-            </a>
-          </motion.div>
         </div>
       </div>
 

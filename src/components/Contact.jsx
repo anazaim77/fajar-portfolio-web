@@ -1,15 +1,13 @@
-import React, { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import {
-  Mail,
-  MapPin,
-  Phone,
-  Send,
+  CheckCircle,
   Github,
   Linkedin,
-  Twitter,
-  CheckCircle,
+  Mail,
+  MapPin,
+  Send,
 } from "lucide-react";
+import { useRef, useState } from "react";
 
 const Contact = () => {
   const ref = useRef(null);
@@ -53,21 +51,14 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "john.doe@example.com",
-      link: "mailto:john.doe@example.com",
+      value: "fajartrigo@gmail.com",
+      link: "mailto:fajartrigo@gmail.com",
       color: "from-cyan-500 to-blue-600",
-    },
-    {
-      icon: Phone,
-      title: "Phone",
-      value: "+1 (555) 123-4567",
-      link: "tel:+15551234567",
-      color: "from-purple-500 to-pink-600",
     },
     {
       icon: MapPin,
       title: "Location",
-      value: "San Francisco, CA",
+      value: "Jakarta, Indonesia",
       link: "#",
       color: "from-green-500 to-teal-600",
     },
@@ -77,25 +68,19 @@ const Contact = () => {
     {
       icon: Github,
       name: "GitHub",
-      link: "https://github.com",
+      link: "https://github.com/anazaim77",
       color: "hover:text-gray-400",
     },
     {
       icon: Linkedin,
       name: "LinkedIn",
-      link: "https://linkedin.com",
+      link: "https://www.linkedin.com/in/fajartripamungkas/",
       color: "hover:text-blue-400",
-    },
-    {
-      icon: Twitter,
-      name: "Twitter",
-      link: "https://twitter.com",
-      color: "hover:text-cyan-400",
     },
     {
       icon: Mail,
       name: "Email",
-      link: "mailto:john.doe@example.com",
+      link: "mailto:fajartrigo@gmail.com",
       color: "hover:text-purple-400",
     },
   ];
@@ -209,11 +194,11 @@ const Contact = () => {
               <div className="flex items-center gap-3">
                 <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
                 <p className="text-white font-semibold">
-                  Available for freelance work
+                  Open to opportunities
                 </p>
               </div>
               <p className="text-gray-400 text-sm mt-2">
-                Currently accepting new projects and opportunities
+                Currently exploring new projects and full-time positions
               </p>
             </motion.div>
           </motion.div>

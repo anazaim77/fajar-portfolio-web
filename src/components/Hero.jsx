@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Download, Mail, Github, Linkedin, ArrowDown } from "lucide-react";
+import avatarImage from "../assets/avatar.png";
 
 const Hero = () => {
   const [text, setText] = useState("");
@@ -9,10 +10,10 @@ const Hero = () => {
   const [typingSpeed, setTypingSpeed] = useState(150);
 
   const phrases = [
-    "Building Beautiful UIs",
-    "React & React Native Expert",
-    "Frontend Architecture",
-    "Mobile-First Development",
+    "Full-Stack JavaScript Expert",
+    "React & React Native Specialist",
+    "Node.js & NestJS Backend",
+    "Testing & CI/CD Automation",
   ];
 
   useEffect(() => {
@@ -83,10 +84,12 @@ const Hero = () => {
             transition={{ type: "spring", stiffness: 300 }}
           >
             <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 rounded-full animate-spin-slow"></div>
-            <div className="absolute inset-1 bg-gray-900 rounded-full flex items-center justify-center">
-              <div className="w-full h-full rounded-full bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center text-4xl md:text-5xl font-bold text-white">
-                JD
-              </div>
+            <div className="absolute inset-1 bg-gray-900 rounded-full overflow-hidden">
+              <img
+                src={avatarImage}
+                alt="Fajar Tri Pamungkas"
+                className="w-full h-full object-cover rounded-full"
+              />
             </div>
           </motion.div>
         </motion.div>
@@ -104,7 +107,7 @@ const Hero = () => {
           variants={itemVariants}
           className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6"
         >
-          <span className="gradient-text">John Doe</span>
+          <span className="gradient-text">Fajar Tri Pamungkas</span>
         </motion.h1>
 
         {/* Role */}
@@ -112,7 +115,8 @@ const Hero = () => {
           variants={itemVariants}
           className="text-2xl md:text-3xl lg:text-4xl text-gray-300 mb-8"
         >
-          Frontend Engineer | React & React Native
+          Software Engineer | Full-Stack JavaScript | React & React Native
+          Specialist
         </motion.h2>
 
         {/* Typing Animation */}
@@ -142,8 +146,9 @@ const Hero = () => {
           </motion.a>
 
           <motion.a
-            href="/resume.pdf"
-            download
+            href="https://drive.google.com/file/d/1hvLdLE66uFJ2u2t2TvJXOJy5XxIgMhE0/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group px-8 py-4 glass-effect rounded-lg font-semibold text-white border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
@@ -161,9 +166,17 @@ const Hero = () => {
           className="flex gap-6 justify-center mb-16"
         >
           {[
-            { icon: Github, href: "https://github.com", label: "GitHub" },
-            { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-            { icon: Mail, href: "mailto:john@example.com", label: "Email" },
+            {
+              icon: Github,
+              href: "https://github.com/anazaim77",
+              label: "GitHub",
+            },
+            {
+              icon: Linkedin,
+              href: "https://www.linkedin.com/in/fajartripamungkas/",
+              label: "LinkedIn",
+            },
+            { icon: Mail, href: "mailto:fajartrigo@gmail.com", label: "Email" },
           ].map((social, index) => (
             <motion.a
               key={index}

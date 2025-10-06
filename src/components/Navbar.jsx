@@ -52,7 +52,7 @@ const Navbar = ({ theme, setTheme }) => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            {"<Dev />"}
+            {"<Code />"}
           </motion.a>
 
           {/* Desktop Navigation */}
@@ -73,7 +73,7 @@ const Navbar = ({ theme, setTheme }) => {
             ))}
 
             {/* Theme Switcher */}
-            <div className="relative">
+            {/* <div className="relative">
               <motion.button
                 onClick={() => setShowThemeMenu(!showThemeMenu)}
                 className="p-2 rounded-lg glass-effect hover:bg-white/10 transition-colors"
@@ -108,7 +108,7 @@ const Navbar = ({ theme, setTheme }) => {
                   ))}
                 </motion.div>
               )}
-            </div>
+            </div> */}
           </div>
 
           {/* Mobile Menu Button */}
