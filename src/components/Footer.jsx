@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Heart, ArrowUp, Github, Linkedin, Mail } from "lucide-react";
+import { APP_VERSION } from "../constants/appInfo";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -133,6 +134,7 @@ const Footer = () => {
             viewport={{ once: true }}
           >
             © {currentYear} Fajar Tri Pamungkas. All rights reserved.
+            <span className="ml-2 text-cyan-400/80">v{APP_VERSION}</span>
           </motion.p>
 
           <motion.p
